@@ -1,0 +1,53 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+.panel {
+    flex: 1;
+    padding: 20px;
+    overflow: auto;
+}
+
+#local-panel {
+    border-right: 1px solid #ccc;
+    background-color: white;
+}
+
+#remote-panel {
+    background-color: white;
+}
+
+tree-view {
+    display: block;
+    margin: 10px 0;
+}
+
+file-item {
+    display: block;
+    padding: 5px;
+    cursor: pointer;
+}
+
+file-item:hover {
+    background-color: #e0e0e0;
+}
+
+directory-item {
+    font-weight: bold;
+}
+
+file-item.draggable {
+    cursor: move;
+}
+
+file-item.drag-over {
+    background-color: #a0cfff;
+}
